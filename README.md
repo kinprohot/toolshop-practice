@@ -14,7 +14,7 @@
 
 | Thành viên | Tài khoản GitHub | Nhiệm vụ chính |
 |---|---|---|
-| Nguyễn Văn Lực | `kinprohot` | Khung kiểm thử POM, Smoke tests, API tests, Network route, BDD, CI/CD (`ci.yml`), Săn lỗi BUGGY & `BUG_REPORT.md` |
+| Nguyễn Hoàng Lực | `kinprohot` | Khung kiểm thử POM, Smoke tests, API tests, Network route, BDD, CI/CD (`ci.yml`), Săn lỗi BUGGY & `BUG_REPORT.md` |
 | Tín | `kaneyoki` | Review Pull Request, phối hợp kiểm thử smoke & giao diện |
 
 ## Bảng Test Case tổng hợp
